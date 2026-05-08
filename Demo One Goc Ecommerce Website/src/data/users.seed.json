@@ -1,0 +1,23 @@
+[
+  {
+    "id": "user-1",
+    "name": "Alice Johnson",
+    "email": "alice@example.com",
+    "password": "password123",
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": "user-2",
+    "name": "Bob Smith",
+    "email": "bob@example.com",
+    "password": "securepass",
+    "createdAt": "2024-01-05"
+  },
+  {
+    "id": "user-3",
+    "name": "Carol White",
+    "email": "carol@example.com",
+    "password": "carol2024",
+    "createdAt": "2024-01-10"
+  }
+]
